@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio Formulario Dinámico</title>
+    <style>
+        /* Estilizamos el select de provincia para que esté oculto al inicio */
+        #select-provincia {
+            visibility: hidden;
+            margin-top: 10px;
+        }
+        
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Formulario de Destino</h2>
+
+    <form>
+        <label for="pais">País:</label>
+        <select id="pais" onchange="verificarPais()">
+            <option value="none">Elija destino</option>
+            <option value="espana">España</option>
+            <option value="fuera">Fuera de España</option>
+        </select>
+
+        <div id="select-provincia">
+            <label for="provincia">Provincia:</label>
+            <select id="provincia">
+                <option>Madrid</option>
+                <option>Barcelona</option>
+                <option>Valencia</option>
+                <option>Sevilla</option>
+            </select>
+        </div>
+    </form>
+
+    <script>
+        function verificarPais() {
+            // Obtenemos los dos elementos
+            const selectPais = document.getElementById('pais');
+            const divProvincia = document.getElementById('select-provincia');
+
+            // Si la opción elegida es "España"
+            if (selectPais.value === "espana") {
+                divProvincia.style.visibility = "visible";
+            } else {
+                // Si eligen cualquier otra cosa, se vuelve a ocultar
+                divProvincia.style.visibility = "hidden";
+            }
+        }
+    </script>
+
+</body>
+</html>

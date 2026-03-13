@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM y Javascrip</title>
+    <script>
+        function cambiaTitulo(){
+            var titulo = document.getElementById("titulo");
+            if(titulo.innerHTML=="Titulo inicial"){
+            titulo.innerHTML="Nuevo titulo";
+}else{
+    titulo.innerHTML="Titulo inicial";
+}
+        }
+    </script>
+</head>
+<body>
+    <h1 id="titulo">Titulo inicial</h1>
+    <button onclick="cambiaTitulo()">Cambiar titulo</button>
+</body>
+</html>

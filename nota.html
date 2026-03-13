@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota media</title>
+</head>
+<body>
+    <button onclick="notaMedia()">Media</button>
+    <script>
+        function notaMedia(){
+            let numNotas = parseInt(prompt("Dime el numero de notas"));
+            let suma=0;
+            let nota
+            for(let i=1;i<=numNotas; i++){
+                 let nota = parseInt(prompt("Dime una nota"));
+                 if(nota>10 || nota<0){
+                    alert("Esa nota no vale")
+                 }else{
+                 suma+=nota;
+                 }
+            }
+           
+            let media=suma/numNotas;
+            alert("La media es: " +media);
+        }
+    </script>
+</body>
+</html>
